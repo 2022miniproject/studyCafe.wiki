@@ -1,3 +1,5 @@
+![스터디카페](https://user-images.githubusercontent.com/103713510/166219968-287222ff-4e19-4238-acd3-6bb4db8e3770.jpg)
+
 "Welcome to the studyCafe wiki!"
 =============
 목차
