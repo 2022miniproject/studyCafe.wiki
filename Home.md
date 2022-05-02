@@ -20,5 +20,5 @@
 * 어떤 함수를 구현 할 것 인지, 누가 어떤 역할을 맡을것인지 정하였다.
 -------------
 **프로젝트 참여자**
->이경민 : <https://github.com/ChilsungCider>     
+>이경민 : <https://github.com/ChilsungCider>    
 >이민서 : <https://github.com/LeeMineo>
